@@ -1,0 +1,34 @@
+
+.move{
+  width:200px;
+  height: 200px;
+  border-radius: 150px;
+ 
+  border: none;
+  
+}
+.r_p_s{
+  display: flex;
+  flex-direction: row;
+ 
+  justify-content: space-between;
+  align-items: center;
+}
+.icon{
+  
+  height: 70px;
+}
+.auto,.rset{
+background-color: green;
+border:none;
+font-size: 15px;
+cursor: pointer;
+color: aliceblue;
+}
+.autostop{
+background-color: rgb(83, 0, 128);
+border:none;
+font-size: 15px;
+cursor: pointer;
+color: aliceblue;
+}
